@@ -1,0 +1,17 @@
+{
+  "id": "ab01ec62-e0d5-46c2-846e-fcf52f5ff7a3",
+  "meta": {
+    "title": "Test",
+    "subject": "Math",
+    "level": "Beginner",
+    "updatedAt": "2025-10-23T14:30:56.923Z"
+  },
+  "notes": [],
+  "flashcards": [
+    {
+      "front": "Question",
+      "back": "Answer"
+    }
+  ],
+  "quiz": []
+}
